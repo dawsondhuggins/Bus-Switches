@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Truck Switch Panel</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #111;
+        color: white;
+        margin: 0;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .container {
+        position: relative;
+        display: inline-block;
+        max-width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    .hotspot {
+        position: absolute;
+        border: 2px solid rgba(0,255,255,0.0);
+        cursor: pointer;
+    }
+
+    .hotspot:hover {
+        border-color: rgba(0,255,255,0.8);
+        background: rgba(0,255,255,0.15);
+    }
+
+    .tooltip {
+        visibility: hidden;
+        width: 240px;
+        background: rgba(0,0,0,0.9);
+        color: #fff;
+        text-align: left;
+        border-radius: 6px;
+        padding: 10px;
+        position: absolute;
+        z-index: 1;
+        bottom: 105%;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 14px;
+        line-height: 1.4;
+        border: 1px solid #00ffff;
+    }
+
+    .hotspot:hover .tooltip {
+        visibility: visible;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+    }
+</style>
+</head>
+<body>
+
+<h1>Interactive Switch Panel Guide</h1>
+<p>Hover your cursor over a switch to see what it does.</p>
+
+<div class="container">
+    <img src="38EF981C-D028-43DE-81F9-D50B530360CA.jpeg" width="1542" height="2048">
+
+    <!-- Top Row -->
+    <div class="hotspot" style="left:17%; top:10%; width:8%; height:10%;">
+        <div class="tooltip"><strong>Marker / Interior Lights</strong><br>Turns vehicle lighting or cab illumination on and off.</div>
+    </div>
+
+    <div class="hotspot" style="left:26%; top:10%; width:8%; height:10%;">
+        <div class="tooltip"><strong>Fog Lights</strong><br>Controls the auxiliary fog lamps for low-visibility driving.</div>
+    </div>
+
+    <div class="hotspot" style="left:36%; top:10%; width:8%; height:10%;">
+        <div class="tooltip"><strong>Hazard Lights</strong><br>Activates all turn signals simultaneously for emergency visibility.</div>
+    </div>
+
+    <!-- Middle Row -->
+    <div class="hotspot" style="left:13%; top:37%; width:8%; height:9%;">
+        <div class="tooltip"><strong>Ignition Interlock / Safety</strong><br>Likely part of a PTO or equipment safety ignition system.</div>
+    </div>
+
+    <div class="hotspot" style="left:31%; top:37%; width:8%; height:9%;">
+        <div class="tooltip"><strong>Body Raise</strong><br>Raises or opens part of the truck body or lift system.</div>
+    </div>
+
+    <div class="hotspot" style="left:40%; top:37%; width:8%; height:9%;">
+        <div class="tooltip"><strong>Body Lower</strong><br>Lowers or closes the truck body or lift system.</div>
+    </div>
+
+    <div class="hotspot" style="left:73%; top:37%; width:8%; height:9%;">
+        <div class="tooltip"><strong>Lane Assist Off</strong><br>Disables lane departure or lane assist functionality.</div>
+    </div>
+
+    <!-- Third Row -->
+    <div class="hotspot" style="left:12%; top:58%; width:8%; height:9%;">
+        <div class="tooltip"><strong>Heated Mirrors</strong><br>Turns on heated side mirrors to reduce fog and ice buildup.</div>
+    </div>
+
+    <div class="hotspot" style="left:30%; top:58%; width:8%; height:9%;">
+        <div class="tooltip"><strong>Axle Lock</strong><br>Locks or unlocks an axle differential for traction control.</div>
+    </div>
+
+    <div class="hotspot" style="left:39%; top:58%; width:8%; height:9%;">
+        <div class="tooltip"><strong>Hill Descent Control</strong><br>Assists with controlled downhill driving.</div>
+    </div>
+
+    <div class="hotspot" style="left:55%; top:58%; width:8%; height:9%;">
+        <div class="tooltip"><strong>Override</strong><br>Overrides an automatic safety or equipment lockout function.</div>
+    </div>
+
+    <div class="hotspot" style="left:64%; top:58%; width:8%; height:9%;">
+        <div class="tooltip"><strong>Traction Control System</strong><br>Disables or adjusts traction control.</div>
+    </div>
+
+    <div class="hotspot" style="left:73%; top:58%; width:8%; height:9%;">
+        <div class="tooltip"><strong>Cruise / Lighting Adjustment</strong><br>Adjusts dashboard or cruise-related brightness/settings.</div>
+    </div>
+
+    <!-- Bottom Row -->
+    <div class="hotspot" style="left:12%; top:83%; width:8%; height:9%;">
+        <div class="tooltip"><strong>Window Control</strong><br>Raises or lowers a powered window or panel.</div>
+    </div>
+
+    <div class="hotspot" style="left:21%; top:83%; width:8%; height:9%;">
+        <div class="tooltip"><strong>Suspension Dump</strong><br>Lowers the air suspension for loading or trailer hookup.</div>
+    </div>
+
+    <div class="hotspot" style="left:30%; top:83%; width:8%; height:9%;">
+        <div class="tooltip"><strong>Load / Unload Axle</strong><br>Controls axle loading or unloading operations.</div>
+    </div>
+
+</div>
+
+</body>
+</html>
